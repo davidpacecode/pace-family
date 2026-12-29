@@ -12,4 +12,4 @@ layout: default
   </wa-random-content>
 </h1>
 
-
+![grand nationals pose](/images/grand_nationals_pose.jpg)
