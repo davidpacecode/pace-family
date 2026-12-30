@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Some Pics"
+title:  "Clarinet, re:Invent, Christmas, Eevee"
 date:   2026-12-28 10:43:35 -0600
 categories: updates
 author: Dave
