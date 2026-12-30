@@ -12,7 +12,8 @@ willamette:
   <% paginator.each do |post| %>
     <li>
       <a href="<%= post.relative_url %>">
-        <%= render Willamette::PostItem.new(post:, post_style: data.willamette.post_style) %>
+        <%# render Willamette::PostItem.new(post:, post_style: data.willamette.post_style) %>
+        <%= render Willamette::PostItem.new(post:, post_style: site.metadata.post_style) %>
       </a>
     </li>
   <% end %>
@@ -22,7 +23,7 @@ willamette:
 </ul>
 
 <% if paginator.total_pages > 1 %>
-  <hr style="margin-block-start: calc(var(--wa-content-spacing) * 2)" />
+  <hr style="margin-block-start: calc(var(--wa-content-spacing) * 2)">
 
   <%= render Willamette::Pagination(paginator:) %>
 <% end %>

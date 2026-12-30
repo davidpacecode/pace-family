@@ -5,11 +5,7 @@ layout: default
 ---
 
 <h1>
-  <wa-random-content id="rc-providing">
-    <p>Seattle karate is a joke!</p>
-    <p>Can Bobby come out to play?</p>
-    <p>Why do they call him DNose??</p>
-  </wa-random-content>
+  <%= render "homepage/homepage_random_heading" %>
 </h1>
 
 <wa-carousel autoplay loop pagination navigation>
@@ -50,3 +46,6 @@ layout: default
     />
   </wa-carousel-item>
 </wa-carousel>
+
+<p style="text-align: center;">Enjoy some miscellaneous pics...</p>
+
