@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Clarinet, re:Invent, Christmas, Eevee"
+title:  "Clarinet, re:Invent, Christmas"
 date:   2026-12-28 10:43:35 -0600
 categories: updates
 author: Dave
@@ -55,9 +55,4 @@ The bird
 ![Christmas day turkey breast](/images/some-pics/roasted_turkey_breast.jpg)
 
 Turkey breast roasted on Christmas Day
-
-![Eevee up close](/images/some-pics/eevee_closeup.jpg)
-
-Eevee up close!
-
 
